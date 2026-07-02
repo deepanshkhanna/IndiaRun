@@ -1,0 +1,68 @@
+# Feature Report
+- **Candidates:** 100,000
+- **Features:** 52
+
+## Key Feature Distributions
+
+- **years_of_experience**: min=1.000, p50=6.800, p95=14.000, max=16.900, missing=0.0%
+- **title_score**: min=0.000, p50=0.000, p95=0.350, max=1.000, missing=0.0%
+- **trajectory_score**: min=0.000, p50=0.000, p95=1.000, max=1.000, missing=0.0%
+- **R**: min=0.000, p50=0.000, p95=0.545, max=1.000, missing=0.0%
+- **career_progression**: min=0.500, p50=0.500, p95=0.500, max=1.000, missing=0.0%
+- **industry_relevance**: min=0.300, p50=0.600, p95=1.000, max=1.000, missing=0.0%
+- **E**: min=0.002, p50=0.607, p95=0.995, max=1.000, missing=0.0%
+- **quality_index**: min=0.125, p50=0.574, p95=0.849, max=1.000, missing=0.0%
+- **saved_by_recruiters_30d**: min=0.000, p50=7.000, p95=18.000, max=80.000, missing=0.0%
+- **search_appearance_30d**: min=0.000, p50=105.000, p95=278.000, max=1490.000, missing=0.0%
+- **profile_views_received_30d**: min=0.000, p50=45.000, p95=107.000, max=374.000, missing=0.0%
+- **github_norm**: min=0.000, p50=0.350, p95=0.484, max=0.969, missing=0.0%
+- **github_missing**: min=0.000, p50=1.000, p95=1.000, max=1.000, missing=0.0%
+- **reliability_index**: min=0.233, p50=0.513, p95=0.683, max=0.863, missing=0.0%
+- **open_to_work_flag**: min=0.000, p50=0.000, p95=1.000, max=1.000, missing=0.0%
+- **recruiter_response_rate**: min=0.020, p50=0.440, p95=0.760, max=0.950, missing=0.0%
+- **is_transition_candidate**: min=0.000, p50=0.000, p95=0.000, max=1.000, missing=0.0%
+- **ai_buzz_count**: min=0.000, p50=0.000, p95=8.000, max=15.000, missing=0.0%
+- **has_any_core**: min=0.000, p50=0.000, p95=1.000, max=1.000, missing=0.0%
+- **assess_present**: min=0.000, p50=0.000, p95=1.000, max=1.000, missing=0.0%
+- **signal_completeness**: min=1.000, p50=1.000, p95=1.000, max=1.000, missing=0.0%
+- **has_rare_cert**: min=0.000, p50=0.000, p95=0.000, max=1.000, missing=0.0%
+- **best_assessment_score**: min=0.000, p50=0.000, p95=70.100, max=97.300, missing=0.0%
+- **skill_mass_raw**: min=0.000, p50=0.229, p95=2.175, max=14.219, missing=0.0%
+- **S**: min=0.000, p50=0.046, p95=0.410, max=0.993, missing=0.0%
+- **fundamentals_count**: min=0.000, p50=0.000, p95=1.000, max=5.000, missing=0.0%
+- **core_skill_count**: min=0.000, p50=0.000, p95=4.000, max=16.000, missing=0.0%
+- **core_ir_count**: min=0.000, p50=0.000, p95=4.000, max=11.000, missing=0.0%
+- **expert_core_flag**: min=0.000, p50=0.000, p95=0.000, max=1.000, missing=0.0%
+- **unverified_buzz_ratio**: min=0.000, p50=0.000, p95=0.000, max=0.143, missing=0.0%
+- **hidden_gem_count**: min=0.000, p50=0.000, p95=0.000, max=9.000, missing=0.0%
+- **assessment_alignment**: min=0.000, p50=0.000, p95=0.615, max=0.939, missing=0.0%
+- **has_ai_skill**: min=0.000, p50=0.000, p95=1.000, max=1.000, missing=0.0%
+- **ai_skill_endorsements**: min=0.000, p50=0.000, p95=85.000, max=519.000, missing=0.0%
+- **field_relevance**: min=0.200, p50=1.000, p95=1.000, max=1.000, missing=0.0%
+- **degree_level**: min=0.500, p50=0.750, p95=1.000, max=1.000, missing=0.0%
+- **inst_tier**: min=0.400, p50=0.450, p95=1.000, max=1.000, missing=0.0%
+- **Ed**: min=0.320, p50=0.768, p95=0.925, max=1.000, missing=0.0%
+- **activity_index**: min=0.020, p50=0.485, p95=0.893, max=0.997, missing=0.0%
+- **Qmix**: min=0.253, p50=0.559, p95=0.772, max=0.998, missing=0.0%
+
+## Importance (correlation with weak-label proxy)
+- activity_index: 0.7842
+- assess_present: 0.7750
+- best_assessment_score: 0.7669
+- assessment_alignment: 0.6308
+- saved_by_recruiters_30d: 0.6232
+- title_score: 0.6227
+- search_appearance_30d: 0.6220
+- R: 0.6132
+- trajectory_score: 0.5848
+- S: 0.5769
+- skill_mass_raw: 0.5506
+- ai_skill_endorsements: 0.5177
+- has_any_core: 0.4425
+- fundamentals_count: 0.4048
+- has_ai_skill: 0.3947
+- profile_views_received_30d: 0.2652
+- ai_buzz_count: 0.2600
+- is_transition_candidate: 0.2495
+- core_skill_count: 0.2200
+- E: 0.1897

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Logs
+debug.log
+
+# IDE / agent
+.cursor/
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Large artifacts (exceed GitHub 100MB file limit)
+data/candidates.jsonl
+Dataset/**/candidates.jsonl
+embeddings/cand_emb.npy
+models/bge-base-en-v1.5/model.safetensors
+
+# Duplicate frozen backup of feature cache
+backups/features.parquet
+
+# Reproducibility run archives (submission.csv is canonical)
+outputs/archive/

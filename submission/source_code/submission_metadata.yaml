@@ -1,0 +1,49 @@
+team_name: "india-run-ranker"
+
+primary_contact:
+  name: "Team Lead"
+  email: "team@example.com"
+  phone: "+91-0000000000"
+
+team_members:
+  - name: "Team Lead"
+    email: "team@example.com"
+    role: "ML Engineer"
+
+github_repo: "https://github.com/deepanshkhanna/IndiaRun"
+sandbox_link: "https://huggingface.co/spaces/YOUR_USERNAME/redrob-ranker"
+
+reproduce_command: "python rank.py --candidates ./data/candidates.jsonl --out ./outputs/submission.csv"
+
+compute:
+  platform: "AMD Ryzen 9 9955HX"
+  cpu_cores: 16
+  ram_gb: 32
+  python_version: "3.12.10"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: true
+  pre_computation_time_minutes: 3
+
+ai_tools_used:
+  - "Claude"
+  - "Cursor"
+
+ai_usage_summary: |
+  Used Claude/Cursor for architecture planning and implementation assistance.
+  Candidate data was processed locally; no candidate records were sent to external LLM APIs during ranking.
+
+methodology_summary: |
+  Coherence-Gated Hybrid Scorer for a Senior AI/ML Search/IR/RAG role. Structured features
+  weight verified role-core skills (fundamentals + IR stack), role identity, experience, and
+  education; BGE-base semantic fit catches hidden-gem phrasing; multiplicative anti-honeypot gate
+  removes keyword-stuffed non-tech impostors; bounded behavioral/activity modifiers refine ties.
+  Embeddings precomputed offline; ranking runs CPU-only in under one minute with no network.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
